@@ -24,7 +24,7 @@ class Film(models.Model):
     year = models.PositiveIntegerField(verbose_name="Год выпуска")
     category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True)
     rating = models.FloatField(default=0, verbose_name="Рейтинг")
-    genre = models.ManyToManyField(Genre, null=True, blank=True)
+    genre = models.ManyToManyField(Genre, blank=True)
     update_at = models.DateTimeField(auto_now=True, null=True)
     created_at = models.DateTimeField(auto_now_add=True, null=True)
 

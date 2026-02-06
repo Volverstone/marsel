@@ -1,5 +1,5 @@
 from django.shortcuts import render, get_object_or_404
-from film.models import Film, Category
+from .models import Film, Category
 
 def base(request):
     categories = Category.objects.all()
